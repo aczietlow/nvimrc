@@ -4,7 +4,6 @@
 vim.g.mapleader = ' '
 vim.g.maplocalleader = ' '
 
-vim.keymap.set('n', '<leader>pv', vim.cmd.Ex, { desc = 'Navigate back to project file tree' })
 
 -- Execute go file.
 vim.keymap.set('n', '<leader>gr', function()
