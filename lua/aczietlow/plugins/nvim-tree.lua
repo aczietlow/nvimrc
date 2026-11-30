@@ -17,20 +17,6 @@ return {
     { '<leader>pv', '<cmd>NvimTreeFindFileToggle<CR>', desc = 'Toggle project file tree' },
   },
   opts = {
-    on_attach = function(bufnr)
-      local api = require 'nvim-tree.api'
-      api.config.mappings.default_on_attach(bufnr)
-
-      -- netrw-style preview: show the file in the main pane, keep focus in the tree.
-      -- (`p` stays as the default paste; <Tab> also previews.)
-      vim.keymap.set('n', 'gP', api.node.open.preview, {
-        buffer = bufnr,
-        noremap = true,
-        silent = true,
-        nowait = true,
-        desc = 'nvim-tree: Open Preview',
-      })
-    end,
     actions = {
       open_file = {
         -- Close the tree after opening a file with <CR> (preview keeps it open)
