@@ -7,4 +7,19 @@ System requirements
 - go
 - npm prettier
 
+Nerdfont (optional)
+
+**MacOS:**
+
+`brew install --cask font-jetbrains-mono-nerd-font`
+Set the font in iterm2.
+
+## Plugins
+
+### File Explorer
+
+nvim-tree
+
+
+
 
